@@ -1,0 +1,1123 @@
+{
+ "generated_at": "2026-12-23T15:07:14Z",
+ "source": "FxTwitter API /2/profile/:handle",
+ "categories": {
+  "大公司官方": {
+   "target": 20,
+   "verified": 20
+  },
+  "研究员/创始人": {
+   "target": 20,
+   "verified": 20
+  },
+  "海外独立开发者": {
+   "target": 20,
+   "verified": 20
+  },
+  "羊毛号": {
+   "target": 15,
+   "verified": 15
+  },
+  "技术号": {
+   "target": 25,
+   "verified": 25
+  }
+ },
+ "accounts": [
+  {
+   "handle": "OpenAI",
+   "name": "OpenAI",
+   "followers": 5754991,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "AnthropicAI",
+   "name": "Anthropic",
+   "followers": 2160587,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "GoogleDeepMind",
+   "name": "Google DeepMind",
+   "followers": 1688845,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "metaai",
+   "name": "AI at Meta",
+   "followers": 10964,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "MistralAI",
+   "name": "Mistral",
+   "followers": 255529,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "deepseek_ai",
+   "name": "DeepSeek",
+   "followers": 1263330,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "huggingface",
+   "name": "Hugging Face",
+   "followers": 886220,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "nvidia",
+   "name": "NVIDIA",
+   "followers": 2815453,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "Microsoft",
+   "name": "Microsoft",
+   "followers": 13058561,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "GoogleAI",
+   "name": "Google AI",
+   "followers": 2518725,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "OpenAIDevs",
+   "name": "OpenAI Developers",
+   "followers": 510097,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "claudeai",
+   "name": "Claude",
+   "followers": 2242806,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "grok",
+   "name": "Grok",
+   "followers": 9553684,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "midjourney",
+   "name": "Midjourney",
+   "followers": 469569,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "AIatMeta",
+   "name": "AI at Meta",
+   "followers": 912062,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "Replit",
+   "name": "Replit ⠕",
+   "followers": 241618,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "vercel",
+   "name": "Vercel",
+   "followers": 484529,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "Cloudflare",
+   "name": "Cloudflare",
+   "followers": 361391,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "Docker",
+   "name": "Docker",
+   "followers": 567789,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "sama",
+   "name": "Sam Altman",
+   "followers": 6570071,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "gdb",
+   "name": "Greg Brockman",
+   "followers": 1128541,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "karpathy",
+   "name": "Andrej Karpathy",
+   "followers": 4561999,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "ylecun",
+   "name": "Yann LeCun",
+   "followers": 1442533,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "demishassabis",
+   "name": "Demis Hassabis",
+   "followers": 1989294,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "followers": 239290638,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "JeffDean",
+   "name": "Jeff Dean",
+   "followers": 555849,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "fchollet",
+   "name": "François Chollet",
+   "followers": 776735,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "hardmaru",
+   "name": "hardmaru",
+   "followers": 460097,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "ilyasut",
+   "name": "Ilya Sutskever",
+   "followers": 948630,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "amasad",
+   "name": "Amjad Masad",
+   "followers": 518199,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "swyx",
+   "name": "swyx",
+   "followers": 229091,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "followers": 280964,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "natfriedman",
+   "name": "Nat Friedman",
+   "followers": 500683,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "rauchg",
+   "name": "Guillermo Rauch",
+   "followers": 935025,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "garrytan",
+   "name": "Garry Tan",
+   "followers": 1159771,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "AravSrinivas",
+   "name": "Aravind Srinivas",
+   "followers": 1175970,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "ClementDelangue",
+   "name": "clem 🤗",
+   "followers": 752131,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "jeremyphoward",
+   "name": "Jeremy Howard",
+   "followers": 338575,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "soumithchintala",
+   "name": "Soumith Chintala",
+   "followers": 342682,
+   "verified": true,
+   "http": 200,
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "levelsio",
+   "name": "@levelsio",
+   "followers": 1009686,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "marclou",
+   "name": "Marc Lou",
+   "followers": 433774,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "dannypostma",
+   "name": "Danny Postma",
+   "followers": 195806,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "tdinh_me",
+   "name": "Tony Dinh",
+   "followers": 212124,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "arvidkahl",
+   "name": "Arvid Kahl",
+   "followers": 219398,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "patio11",
+   "name": "Patrick McKenzie",
+   "followers": 205210,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "rrhoover",
+   "name": "Ryan Hoover",
+   "followers": 494286,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "IndieHackers",
+   "name": "Indie Hackers",
+   "followers": 152050,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "chddaniel",
+   "name": "Daniel Ch",
+   "followers": 29938,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "tibo_maker",
+   "name": "Tibo",
+   "followers": 222709,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "yongfook",
+   "name": "Jon Yongfook",
+   "followers": 181419,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "csallen",
+   "name": "Courtland Allen",
+   "followers": 71089,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "thepatwalls",
+   "name": "Pat Walls",
+   "followers": 143644,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "dvassallo",
+   "name": "Daniel Vassallo",
+   "followers": 207080,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "shl",
+   "name": "Sahil Lavingia",
+   "followers": 395537,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "ajlkn",
+   "name": "aj",
+   "followers": 64688,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "Wario64",
+   "name": "Wario64",
+   "followers": 1687944,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "slickdeals",
+   "name": "Slickdeals.net",
+   "followers": 216658,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "cheapassgamer",
+   "name": "Cheap Ass Gamer",
+   "followers": 6534,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "OneMileataTime",
+   "name": "Ben Schlappig",
+   "followers": 85793,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "ClarkDeals",
+   "name": "Clark Deals",
+   "followers": 8200,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "github",
+   "name": "GitHub",
+   "followers": 2766711,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "ollama",
+   "name": "ollama",
+   "followers": 199455,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "ycombinator",
+   "name": "Y Combinator",
+   "followers": 1679692,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "ProductHunt",
+   "name": "Product Hunt 😸",
+   "followers": 567884,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "verge",
+   "name": "The Verge",
+   "followers": 4775401,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "WIRED",
+   "name": "WIRED",
+   "followers": 10463098,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "arstechnica",
+   "name": "Ars Technica",
+   "followers": 2603314,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "ThePracticalDev",
+   "name": "DEV Community",
+   "followers": 316200,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "reactjs",
+   "name": "React",
+   "followers": 851000,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "rustlang",
+   "name": "Rust Language",
+   "followers": 152322,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "golang",
+   "name": "Go",
+   "followers": 216486,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "deno_land",
+   "name": "Deno",
+   "followers": 101013,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "biomejs",
+   "name": "Biome",
+   "followers": 9899,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "vite_js",
+   "name": "Vite ⚡",
+   "followers": 145872,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "runwayml",
+   "name": "Runway",
+   "followers": 300442,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "kubernetesio",
+   "name": "Kubernetes",
+   "followers": 330472,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "ThePSF",
+   "name": "Python Software Foundation",
+   "followers": 693253,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "nodejs",
+   "name": "Node.js",
+   "followers": 924132,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "bunjavascript",
+   "name": "Bun",
+   "followers": 84512,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "hackernews",
+   "name": "Hacker News",
+   "followers": 112653,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "stephsmithio",
+   "name": "Steph Smith",
+   "followers": 165392,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "harrydry",
+   "name": "Harry Dry",
+   "followers": 49911,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "thejustinwelsh",
+   "name": "Justin Welsh",
+   "followers": 598923,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "Codie_Sanchez",
+   "name": "Codie Sanchez",
+   "followers": 718876,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "RetailMeNot",
+   "name": "RetailMeNot.com",
+   "followers": 166290,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "Groupon",
+   "name": "Groupon",
+   "followers": 126905,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "bradsdeals",
+   "name": "Brad's Deals",
+   "followers": 52791,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "Hip2Save",
+   "name": "Hip2Save",
+   "followers": 30765,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "KrazyCouponLady",
+   "name": "KrazyCouponLady",
+   "followers": 61151,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "FreeStuffFinder",
+   "name": "Free Stuff Finder",
+   "followers": 22212,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "Rakuten",
+   "name": "Rakuten",
+   "followers": 158538,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "Swagbucks",
+   "name": "Swagbucks",
+   "followers": 267944,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "StackOverflow",
+   "name": "Stack Overflow",
+   "followers": 257534,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "hackernoon",
+   "name": "HackerNoon | Learn Any Technology",
+   "followers": 94721,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "InfoQ",
+   "name": "InfoQ",
+   "followers": 57743,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "TheRegister",
+   "name": "The Register",
+   "followers": 101559,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "ZDNET",
+   "name": "ZDNET",
+   "followers": 442337,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "briankrebs",
+   "name": "briankrebs",
+   "followers": 334230,
+   "verified": true,
+   "http": 200,
+   "category": "技术号"
+  },
+  {
+   "handle": "Ibotta",
+   "name": "Ibotta",
+   "followers": 204931,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  },
+  {
+   "handle": "FetchRewards",
+   "name": "Fetch",
+   "followers": 160416,
+   "verified": true,
+   "http": 200,
+   "category": "羊毛号"
+  }
+ ],
+ "rejected": [
+  {
+   "handle": "xai",
+   "name": "xAI",
+   "followers": 0,
+   "verified": true,
+   "http": 200,
+   "category": "大公司官方"
+  },
+  {
+   "handle": "QwenLM",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "大公司官方"
+  },
+  {
+   "handle": "PerplexityAI",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "大公司官方"
+  },
+  {
+   "handle": "cursor_ai",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "大公司官方"
+  },
+  {
+   "handle": "elevenlabsio",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "大公司官方"
+  },
+  {
+   "handle": "StabilityAI",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "大公司官方"
+  },
+  {
+   "handle": "cohere",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "大公司官方"
+  },
+  {
+   "handle": "supabase",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "大公司官方"
+  },
+  {
+   "handle": "AndrewYNg",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "drfeifei",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "dhh",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "paulg",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "lucasbeyerml",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "研究员/创始人"
+  },
+  {
+   "handle": "mubashariqbal",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "jasonleowsg",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "DagobertRenouf",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "anthilemoon",
+   "name": "Old Account",
+   "followers": 0,
+   "verified": true,
+   "http": 200,
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "damengchen",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "jdnoc",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "benln",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "marc_louvion",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "nicolasbouliane",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "海外独立开发者"
+  },
+  {
+   "handle": "ggdeals",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "IsThereAnyDeal",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "DoctorofCredit",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "thepointsguy",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "FrequentMiler",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "DannyDealGuru",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "DealNews",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "BensBargains",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "Dealmoon",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "dealabs",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "TechDeals",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "ViewFromTheWing",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "KinjaDeals",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "dealmoonca",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "TheDealGuy",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "SlickdealsDeals",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "羊毛号"
+  },
+  {
+   "handle": "langchainai",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "技术号"
+  },
+  {
+   "handle": "llama_index",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "技术号"
+  },
+  {
+   "handle": "TechCrunch",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "技术号"
+  },
+  {
+   "handle": "hashnode",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "技术号"
+  },
+  {
+   "handle": "freeCodeCamp",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "技术号"
+  },
+  {
+   "handle": "javascript",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "技术号"
+  },
+  {
+   "handle": "typescript",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "技术号"
+  },
+  {
+   "handle": "nextjs",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "技术号"
+  },
+  {
+   "handle": "tailwindcss",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "技术号"
+  },
+  {
+   "handle": "OpenAIdevs2",
+   "verified": false,
+   "error": "HTTP Error 404: Not Found",
+   "category": "技术号"
+  }
+ ],
+ "total": 100
+}
